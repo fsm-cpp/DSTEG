@@ -1,0 +1,57 @@
+{
+  "note": "Extracted from completed Google Colab runs (container hostnames and timestamps stripped). Training and adaptation were NOT re-run for this open-source release package.",
+  "r20261212_v5": {
+    "total_verified_runs": 360,
+    "gpu_counts": {
+      "Tesla T4": 360
+    },
+    "runtime_environment": {
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "torch": "2.14.1+cu130",
+      "cuda_version": "13.0",
+      "cuda_available": true,
+      "gpu_name": "Tesla T4",
+      "gpu_total_memory_gib": 14.56,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "matmul_tf32": false,
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "sklearn": "1.8.0",
+      "transformers": "4.57.3",
+      "peft": "0.18.0",
+      "accelerate": "1.12.0",
+      "momentfm": "unknown"
+    },
+    "momentfm_version_from_requirements": "0.1.5"
+  },
+  "r20261214_v5_addon": {
+    "total_verified_runs": 642,
+    "gpu_counts": {
+      "Tesla T4": 642
+    },
+    "runtime_environment": {
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "torch": "2.14.1+cu130",
+      "cuda_version": "13.0",
+      "cuda_available": true,
+      "gpu_name": "Tesla T4",
+      "gpu_total_memory_gib": 14.56,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "matmul_tf32": false,
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "sklearn": "1.8.0",
+      "transformers": "4.57.3",
+      "peft": "0.18.0",
+      "accelerate": "1.12.0",
+      "momentfm": "unknown"
+    },
+    "momentfm_version_from_requirements": "0.1.5"
+  }
+}

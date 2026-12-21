@@ -1,0 +1,10 @@
+# Lightweight CPU dependencies for offline result verification, table rebuild, and figure redraw.
+# Tested without GPU, Colab, or Google Drive.
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+matplotlib>=3.8.0
+
+# For running end-to-end GPU training and adaptation from scratch (NOT re-run in this release pass),
+# additionally install PyTorch (CUDA) and the frozen package list in configs/requirements_colab.txt
+# (momentfm==0.1.5, transformers==4.57.3, peft==0.18.0, accelerate==1.12.0, scikit-learn==1.8.0, einops, tqdm, sentencepiece).

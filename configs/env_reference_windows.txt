@@ -1,0 +1,15 @@
+# Reference package versions from original Windows .venv_supplement (compatibility reference only)
+# Do NOT upload Windows .venv to Linux/Colab.
+python==3.12.2
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+torchaudio==2.6.0+cu124
+momentfm==0.1.5
+transformers==4.57.3
+peft==0.18.0
+accelerate==1.12.0
+scikit-learn==1.8.0
+scipy==1.16.3
+numpy==2.3.5
+pandas==2.3.3
+pytorch-lightning==2.6.6

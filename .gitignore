@@ -1,0 +1,15 @@
+# Generated verification & reproduction outputs
+outputs/
+
+# External datasets and pretrained weights (downloaded separately by users)
+data/
+pretrained/
+
+# Python caches & OS junk
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

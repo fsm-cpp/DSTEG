@@ -1,0 +1,51 @@
+{
+  "schema": "dsteg_open_source_completeness_audit_v1",
+  "no_retraining_or_backfill_performed": true,
+  "batches": {
+    "r20261212_v5": {
+      "manifest_file": "configs/manifests/r20261212_v5_jobs.csv",
+      "manifest_sha256": "f71f7ab017939d3f714765249e5eafeb270776b5f13659a372e2a56807cab413",
+      "manifest_cells": 360,
+      "verified_completed_cells": 360,
+      "missing_run_ids": [],
+      "extra_dirs_not_in_manifest": [],
+      "duplicate_run_ids": [],
+      "duplicate_task_cells": [],
+      "mismatches": [],
+      "passed": true
+    },
+    "r20261214_v5_addon": {
+      "manifest_file": "configs/manifests/r20261214_v5_addon_jobs.csv",
+      "manifest_sha256": "0b82f76b2c774079cce32bc2c0b9d5dd2d17b2a0ac7a7fc9a890e6f843666b8c",
+      "manifest_cells": 642,
+      "verified_completed_cells": 642,
+      "by_stage_counts": {
+        "source_rf": 90,
+        "baselines": 540,
+        "ablation_3x3": 9,
+        "benchmark": 3
+      },
+      "missing_run_ids": [],
+      "extra_dirs_not_in_manifest": [],
+      "duplicate_run_ids": [],
+      "duplicate_task_cells": [],
+      "mismatches": [],
+      "passed": true
+    }
+  },
+  "total_manifest_cells": 1002,
+  "extracted_row_counts": {
+    "main_comparison_manifest_runs": 990,
+    "main_comparison_derived_source_only_rows": 90,
+    "pf_plus_embedded_readout_rows": 90,
+    "ablation_3x3_distinct_bundle_runs": 9,
+    "ablation_3x3_variant_rows": 198,
+    "sensitivity_3x3_distinct_bundle_runs": 9,
+    "sensitivity_3x3_setting_rows": 63,
+    "benchmark_3x1_distinct_runs": 3,
+    "benchmark_3x1_variant_rows": 12,
+    "fig4b_cwru_1797_to_1750_event_rows": 3411,
+    "fig5c_pu_reliability_event_rows": 31104,
+    "fig6_representative_trace_rows": 3201
+  }
+}

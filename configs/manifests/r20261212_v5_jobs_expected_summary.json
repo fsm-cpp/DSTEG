@@ -1,0 +1,33 @@
+{
+  "manifest_file": "jobs.csv",
+  "manifest_sha256": "f71f7ab017939d3f714765249e5eafeb270776b5f13659a372e2a56807cab413",
+  "target_orders_sha256": "9370088feae6f3f2713ece4cca17695d16bec6cd43f24de001d7c4da65077b74",
+  "total_cells": 360,
+  "unique_dsteg_source_identities": 33,
+  "by_priority": {
+    "P0": 360
+  },
+  "by_block": {
+    "A": 180,
+    "F": 180
+  },
+  "by_scope": {
+    "T24": 288,
+    "T6": 72
+  },
+  "by_dataset": {
+    "cwru": 144,
+    "kaist": 72,
+    "pu": 144
+  },
+  "by_runner": {
+    "dsteg": 180,
+    "sdalr": 180
+  },
+  "by_variant": {
+    "full_r0": 90,
+    "pf": 90,
+    "sdalr_native": 90,
+    "sdalr_stream": 90
+  }
+}

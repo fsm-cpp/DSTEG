@@ -1,0 +1,30 @@
+{
+  "release_id": "r20261214_v5_addon",
+  "parent_release_id": "r20261212_v5",
+  "manifest_file": "addon_jobs.csv",
+  "manifest_sha256": "0b82f76b2c774079cce32bc2c0b9d5dd2d17b2a0ac7a7fc9a890e6f843666b8c",
+  "target_orders_sha256": "9370088feae6f3f2713ece4cca17695d16bec6cd43f24de001d7c4da65077b74",
+  "total_cells": 642,
+  "by_stage": {
+    "ablation_3x3": 9,
+    "baselines": 540,
+    "benchmark": 3,
+    "source_rf": 90
+  },
+  "by_dataset": {
+    "cwru": 256,
+    "kaist": 130,
+    "pu": 256
+  },
+  "by_variant": {
+    "acp_style": 90,
+    "bundle_3x3": 9,
+    "cdan_style": 90,
+    "conf_only": 90,
+    "dann_style": 90,
+    "shot_style": 90,
+    "source_rf": 90,
+    "steady_state_bench": 3,
+    "tent_style": 90
+  }
+}

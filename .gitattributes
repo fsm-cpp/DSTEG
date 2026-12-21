@@ -1,0 +1,4 @@
+# These files are verified against the exact bytes of the frozen experiments.
+/configs/manifests/*.csv -text
+/configs/splits.csv -text
+/configs/target_orders.json -text
