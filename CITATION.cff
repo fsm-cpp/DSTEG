@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, please cite it using the metadata below."
+title: "What Verified Feedback Misses: Coverage-Aware Adaptation with a Dynamic Evidence Graph for Cross-Condition Bearing Fault Diagnosis"
+type: software
+authors:
+  - given-names: Simo
+    family-names: Feng
+  - given-names: Jinsong
+    family-names: Yu
+  - given-names: Zhanbao
+    family-names: Gao
+repository-code: "https://github.com/fsm-cpp/DSTEG"
+license: Apache-2.0
